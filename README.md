@@ -1,8 +1,8 @@
-# kindle-interface
+# `kindle-interface` — Lightweight E-Ink Reader UI Prototype
 
-Distraction-free **Kindle E-Ink Reader** interface in static HTML5/CSS/JS featuring warm paper monochrome contrast (`#F3EFE6`), book switcher, page navigation, keyboard shortcuts (`ArrowLeft`/`ArrowRight`), font sizing (`A-`/`A+`), and per-book bookmark persistence.
+Minimalist browser e-reader prototype inspired by classic E-Ink typography, high-contrast pagination, and clean chapter reading views, backed by automated tests and CI.
 
-## Test
+## Local Preview & Tests
 ```bash
-python -m unittest discover -s tests -v
+python -m http.server 8000
 ```
